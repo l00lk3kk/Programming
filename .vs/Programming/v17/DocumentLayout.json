@@ -3,8 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\123\\source\\repos\\Programming\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\Users\\123\\source\\repos\\Programming\\.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\model\\season.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\model\\season.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\model\\smartphonemanufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\model\\smartphonemanufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\model\\studyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\model\\studyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\model\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\model\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\model\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\model\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\model\\weekday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\model\\weekday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|c:\\users\\123\\source\\repos\\programming\\programming\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F154F037-3632-4DCD-8283-1A2A061C2F28}|Programming\\Programming.csproj|solutionrelative:programming\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,11 +51,106 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Form1.cs",
-              "RelativeDocumentMoniker": "Programming\\Form1.cs",
-              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Form1.cs [Design]",
-              "RelativeToolTip": "Programming\\Form1.cs [Design]",
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-01T18:31:16.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Season.cs",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Season.cs",
+              "RelativeDocumentMoniker": "Programming\\Model\\Season.cs",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Season.cs",
+              "RelativeToolTip": "Programming\\Model\\Season.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:23:40.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SmartphoneManufacturer.cs",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\SmartphoneManufacturer.cs",
+              "RelativeDocumentMoniker": "Programming\\Model\\SmartphoneManufacturer.cs",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\SmartphoneManufacturer.cs",
+              "RelativeToolTip": "Programming\\Model\\SmartphoneManufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:23:00.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudyForm.cs",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\StudyForm.cs",
+              "RelativeDocumentMoniker": "Programming\\Model\\StudyForm.cs",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\StudyForm.cs",
+              "RelativeToolTip": "Programming\\Model\\StudyForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:21:57.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Color.cs",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Color.cs",
+              "RelativeDocumentMoniker": "Programming\\Model\\Color.cs",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Color.cs",
+              "RelativeToolTip": "Programming\\Model\\Color.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:17:30.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Genre.cs",
+              "RelativeDocumentMoniker": "Programming\\Model\\Genre.cs",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Genre.cs",
+              "RelativeToolTip": "Programming\\Model\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:16:26.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Weekday.cs",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Weekday.cs",
+              "RelativeDocumentMoniker": "Programming\\Model\\Weekday.cs",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\Model\\Weekday.cs",
+              "RelativeToolTip": "Programming\\Model\\Weekday.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T18:10:56.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\View\\MainForm.cs",
+              "RelativeDocumentMoniker": "Programming\\View\\MainForm.cs",
+              "ToolTip": "C:\\Users\\123\\source\\repos\\Programming\\Programming\\View\\MainForm.cs [Design]",
+              "RelativeToolTip": "Programming\\View\\MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T17:17:22.952Z",
               "EditorCaption": " [Design]"
